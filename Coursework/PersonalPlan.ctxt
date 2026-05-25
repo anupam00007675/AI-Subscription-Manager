@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=PersonalPlan
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ ProPlan\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=modelName\ price\ parameterCount\ contextWindow\ availableTokens
+comment1.target=PersonalPlan(java.lang.String,\ double,\ int,\ int,\ int)
+comment2.params=
+comment2.target=int\ getAvailableTokens()
+comment3.params=extraTokens
+comment3.target=java.lang.String\ purchaseTokens(int)
+comment4.params=promptText\ expectedOutputTokens
+comment4.target=java.lang.String\ enterPrompt(java.lang.String,\ int)
+comment5.params=
+comment5.target=java.lang.String\ display()
+numComments=6

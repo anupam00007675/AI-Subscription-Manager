@@ -1,0 +1,17 @@
+Index: 0
+--- Personal Plan ---
+Model Name     : Gpt 3
+Price (per 1L) : Rs. 150.0
+Parameters     : 30 Billion
+Context Window : 128000 tokens
+Available Tokens: 138
+-----------------------------
+Index: 1
+--- Pro Plan ---
+Model Name     : gemini
+Price (per 1L) : Rs. 180.0
+Parameters     : 40 Billion
+Context Window : 138000 tokens
+Team Slots     : 4
+Team Members   : [anupam]
+-----------------------------
